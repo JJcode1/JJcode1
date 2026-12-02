@@ -7,9 +7,9 @@
 - Relevant coursework: Intro Problem Solving/Programming(Python), Object Oriented Programming(Java), Computer Organization
   
 ## Tech Stack
-- Languages: Python, Java
-- Concepts: Object oriented programming
-- Currently learning: Data Structures 
+- Languages: Python, Java, MATLAB
+- Concepts: Object Oriented Programming
+- Currently learning: Linux(Bootcamp) and Microprocessors(Arduino)
 
 ## Connect
 - LinkedIn: [https://www.linkedin.com/in/joshua-johnson-459b251a2/]
