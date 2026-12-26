@@ -12,8 +12,8 @@
 - Currently learning: Microcontrollers & Data Science approaches via Codecademy bootcamp 
 
 ## Connect
-- LinkedIn: [https://www.linkedin.com/in/joshua-johnson-459b251a2/]
-- Email: [jjohn345@odu.edu]
-- Portfolio / Resume: 
+- LinkedIn: [Joshua Johnson](https://www.linkedin.com/in/joshua-johnson-459b251a2/)
+- Email: [jjohn345@odu.edu](mailto:jjohn345@odu.edu)
+- Resume: [View / Download Resume](./Joshua_Johnson_CV_2027.pdf)
 
 
